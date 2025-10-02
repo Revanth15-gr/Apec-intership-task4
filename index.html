@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revanth Gudala - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<header>
+    <a href="#" class="logo">Portfolio</a>
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+    <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Hi, I'm Revanth Gudala</h1>
+    <p>Frontend Developer | Web Designer | Lifelong Learner</p>
+    <a href="src/revanth_cv.pdf" class="btn">Download CV</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>B.Tech student & Frontend Developer. Passionate about building responsive and interactive websites using HTML, CSS, JS.</p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+        <div class="project-box">
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio built with HTML, CSS, and JS.</p>
+            <a href="index.html">View</a>
+        </div>
+        <div class="project-box">
+            <h3>To-Do App</h3>
+            <p>Tasks saved using localStorage for persistence.</p>
+            <a href="todo.html">View</a>
+        </div>
+        <div class="project-box">
+            <h3>Product Page</h3>
+            <p>Interactive filters & sorting by category, price, rating.</p>
+            <a href="product.html">View</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
